@@ -10,8 +10,14 @@
         background-position: right 0;
         background-size:cover;
        background-blend-mode: lighten;}
-       
-       
+       .container   
+       {display: flex;
+       width: 1200px;}
+       @media screen and (max-width: 768px;){
+              
+       .container{flex-direction:column ;
+       width: 100%;
+padding: 10px;}}
  html, body {
         height: 100%;
         margin: 0;}
