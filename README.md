@@ -4,5 +4,5 @@ Portfolio criado como parte do Programa Trilhas ,para pratica dos fundamentos de
 
 O portfólio exibe uma breve apresentação de perfil alem de atalhos para paginas de projetos e certificados.
 
-link pagina do Portfólio : https://junnyel.github.io/PortfolioTRILHAS/projetos.html
+link pagina do Portfólio : https://junnyel.github.io/PortfolioTRILHAS/
 
