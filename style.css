@@ -52,33 +52,38 @@ body
         padding-left: 24px;
        
     }
- .drive-link {       background-color:hsl(311, 82%, 59%) ;
-                     border-radius: 8px;
-                     text-decoration: none;
-                     gap:20px;
-                     width: 540px;
-                     height: 56px;
-                     display:flex;
-                     align-items: center;
-                     justify-content: center;
-                     margin:16px ;
-                     background-color: hsl(311, 82%, 59%);
-                     cursor: pointer;
+ .drive-link {      
+        border-radius: 8px;
+        text-decoration: none;
+        gap:20px;
+        width: 540px;
+        height: 56px;
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        margin:16px ;
+        background-color: hsl(311, 82%, 59%);
+        cursor: pointer;
               }
+.drive-link a {
+       text-decoration:none;
+       color: #420b58;
+}
+              
                     
               
    .lista-projetos {
        
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-            padding: 20px;   }
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;   }
   .card-projeto{
-              background-color:hsl(311, 82%, 59%) ;
-                     border-radius: 8px;
-                    text-decoration: none;
-                    opacity: 0.8;
-                    gap:20px;
+        background-color:hsl(311, 82%, 59%) ;
+        border-radius: 8px;
+        text-decoration: none;
+        opacity: 0.8;
+        gap:20px;
              
        }
   .card-projeto h2 { font-size: 1,25rem;
