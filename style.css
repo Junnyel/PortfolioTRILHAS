@@ -34,7 +34,7 @@ body
         margin-top:auto;
         gap: 16px;
         height: 56;}
- button {color:#420b58 ;
+ button {
         width: 540px;
         height: 56px;
         display:flex;
