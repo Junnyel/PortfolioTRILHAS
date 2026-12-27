@@ -119,6 +119,12 @@ border-radius: 50%;}
                    width:100%;
                    margin:0;
                    padding:0 16px;}
+ .container-button a,
+ .container-button button {width:100%;
+                           max-width:400px;
+                           margib:8px 0;
+  
+ }
  .card-projeto {width:100%;
                 padding:32px 24px 40px;
  }
