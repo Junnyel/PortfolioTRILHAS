@@ -105,3 +105,13 @@ body
 img {width: 150px;
 height: 150px;
 border-radius: 50%;} 
+
+@media @media (max-width: 900px) {
+
+     .container {
+                 flex-direction: column;
+  }
+
+    .form-container {
+                padding: 32px 24px 40px;}
+}
