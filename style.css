@@ -78,9 +78,8 @@ body
   .card-projeto{
         background-color:hsl(311, 82%, 59%) ;
         text-decoration: none;
-        opacity: 0.8;
         gap:20px;
-             
+        border: 3px solid #5a4e8c;     
        }
 .card-projeto img {
         display:block;
@@ -89,6 +88,7 @@ body
         max-width: none;
         border-radius: 0;
         object-fit: cover;
+        object-position: center;
 }
   .card-projeto h2 { 
         font-size: 1,25rem;
