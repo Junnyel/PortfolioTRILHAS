@@ -27,7 +27,7 @@ body{
     width: 700px;
     margin: auto;
     background-color: transparent;
-    border:2px solid rgba(255, 255, 255, .2);
+    border:2px solid #6c4ab6;
     border-radius: 10px;
     color: #fff;
     padding: 20px;
@@ -71,7 +71,7 @@ button[onclick="history.back()"]
         box-sizing: border-box;
 
 }
- .drive-link {      
+.drive-link {      
         border-radius: 8px;
         text-decoration: none;
         gap:20px;
@@ -98,7 +98,7 @@ button[onclick="history.back()"]
         width: min(90%, 600px);
         margin: 0 auto;
        }
-  .card-projeto{
+.card-projeto{
         background-color:hsl(311, 82%, 59%) ;
         text-decoration: none;
         gap:20px;
@@ -114,13 +114,13 @@ button[onclick="history.back()"]
         object-fit: cover;
         object-position: top;
 }
-  .card-projeto h2 { 
+.card-projeto h2 { 
         font-size: 1,25rem;
         margin-bottom: 10px;
         color: hsl(283, 78%, 19%); }
 
 
-  .card-projeto p {
+.card-projeto p {
         font-size: 0,95rem;
         color: hsl(283, 78%, 19%);
                 }
