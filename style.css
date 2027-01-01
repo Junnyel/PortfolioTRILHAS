@@ -4,7 +4,7 @@
 
 
 body{ 
-    min-height: 100vh;   
+   
     font-family: "Inter", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -21,6 +21,20 @@ body{
         height: auto;
         overflow-y: auto;
         margin: 0;}
+       
+.card    {
+    box-sizing: border-box;
+    width: 700px;
+    margin: auto;
+    background-color: transparent;
+    border:2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    backdrop-filter: blur(20px);
+}
+
 
 .container-button {
         display: flex;
@@ -82,6 +96,7 @@ button[onclick="history.back()"]
         grid-template-columns: repeat(2, 1fr);
         gap: 20px;
         width: min(90%, 600px);
+        margin: 0 auto;
        }
   .card-projeto{
         background-color:hsl(311, 82%, 59%) ;
@@ -123,4 +138,3 @@ button[onclick="history.back()"]
 img {width: 150px;
 height: 150px;
 border-radius: 50%;} 
-
